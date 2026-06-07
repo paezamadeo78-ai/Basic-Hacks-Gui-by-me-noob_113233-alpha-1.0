@@ -1,13 +1,24 @@
-local ScriptInfo={name="Basics Hacks",version="v1.0 Alpha",author="Noob_113233",updateLog={["v1.0 Alpha"]={"- Lanzamiento inicial","- GUI base con botones y toggles","- Pantalla de bienvenida 10s","- Sistema de idiomas","- Boton de Ajustes","- Boton flotante abrir/cerrar","- Menu arrastrable"}}}
-local Languages={english={welcome="Thank you for using my script,\nmade by Noob_113233.\nSolo project",title="Basics Hacks",settings="Ajustes",language="Language",close="X",walkspeed="WalkSpeed x2",reset="Reset Character",noclip="Noclip",version="Version: v1.0 Alpha",closing="Closing in "},spanish={welcome="Gracias por usar mi script!\nHecho por Noob_113233.\nProyecto Solo",title="Basics Hacks",settings="Ajustes",language="Idioma",close="X",walkspeed="WalkSpeed x2",reset="Resetear Personaje",noclip="Noclip",version="Version: v1.0 Alpha",closing="Cerrando en "},russian={welcome="Spasibo za ispolzovanie!\nAvtor: Noob_113233\nSolnyy proekt",title="Basics Hacks",settings="Nastroyki",language="Yazyk",close="X",walkspeed="Skorost x2",reset="Sbros personazha",noclip="Noklip",version="Versiya: v1.0 Alpha",closing="Zakrytie cherez "},portuguese={welcome="Obrigado por usar meu script!\nFeito por Noob_113233.\nProjeto Solo",title="Basics Hacks",settings="Configuracoes",language="Idioma",close="X",walkspeed="WalkSpeed x2",reset="Resetar Personagem",noclip="Noclip",version="Versao: v1.0 Alpha",closing="Fechando em "},hindi={welcome="Mere script ke liye dhanyavaad!\nNirmata: Noob_113233\nSolo Project",title="Basics Hacks",settings="Settings",language="Bhasha",close="X",walkspeed="Speed x2",reset="Reset",noclip="Noclip",version="Sanskaran: v1.0 Alpha",closing="Band ho raha hai "},japanese={welcome="Go-riyou arigatou gozaimasu!\nSakusha: Noob_113233\nSoro seisaku",title="Basics Hacks",settings="Settei",language="Gengo",close="X",walkspeed="Supido x2",reset="Risetto",noclip="Nokurippu",version="Bajon: v1.0 Alpha",closing="Tojimasu "}}
+local ScriptInfo={name="Basics Hacks",version="v1.1 Alpha",author="Noob_113233",updateLog={["v1.0 Alpha"]={"- Lanzamiento inicial","- GUI base con botones y toggles","- Pantalla de bienvenida 10s","- Sistema de idiomas","- Boton de Ajustes","- Boton flotante abrir/cerrar","- Menu arrastrable"},["v1.1 Alpha"]={"- JumpPower con TextBox","- ESP (Nombre+Caja+Distancia)","- InfiniteJump","- Invisible FE","- Godmode","- GUI Customization (colores y fuentes)","- Arabe y Aleman añadidos","- Todos los toggles actualizados"}}}
+local Languages={english={welcome="Thank you for using my script,\nmade by Noob_113233.\nSolo project",title="Basics Hacks",settings="Settings",language="Language",close="X",walkspeed="WalkSpeed x2",reset="Reset Character",noclip="Noclip",version="Version: v1.1 Alpha",closing="Closing in ",jumppower="JumpPower",infjump="Infinite Jump",esp="ESP (Name+Box+Distance)",invisible="Invisible FE",godmode="Godmode",guicustom="GUI Customization",color="GUI Color",font="Font Style",updatelog="Update Log"},spanish={welcome="Gracias por usar mi script!\nHecho por Noob_113233.\nProyecto Solo",title="Basics Hacks",settings="Ajustes",language="Idioma",close="X",walkspeed="WalkSpeed x2",reset="Resetear Personaje",noclip="Noclip",version="Version: v1.1 Alpha",closing="Cerrando en ",jumppower="Fuerza de Salto",infjump="Salto Infinito",esp="ESP (Nombre+Caja+Distancia)",invisible="Invisible FE",godmode="Modo Dios",guicustom="Personalizar GUI",color="Color del GUI",font="Estilo de Fuente",updatelog="Registro de Updates"},russian={welcome="Spasibo!\nAvtor: Noob_113233\nSolnyy proekt",title="Basics Hacks",settings="Nastroyki",language="Yazyk",close="X",walkspeed="Skorost x2",reset="Sbros",noclip="Noklip",version="Versiya: v1.1 Alpha",closing="Zakrytie cherez ",jumppower="Sila pryzhka",infjump="Beskonechnyy pryzhok",esp="ESP",invisible="Nevidimyy FE",godmode="Rezhim Boga",guicustom="Nastroyka GUI",color="Tsvet GUI",font="Stil Shrifta",updatelog="Zhurnal obnovleniy"},portuguese={welcome="Obrigado por usar meu script!\nFeito por Noob_113233.\nProjeto Solo",title="Basics Hacks",settings="Configuracoes",language="Idioma",close="X",walkspeed="WalkSpeed x2",reset="Resetar",noclip="Noclip",version="Versao: v1.1 Alpha",closing="Fechando em ",jumppower="Forca de Pulo",infjump="Pulo Infinito",esp="ESP (Nome+Caixa+Distancia)",invisible="Invisivel FE",godmode="Modo Deus",guicustom="Personalizar GUI",color="Cor do GUI",font="Estilo de Fonte",updatelog="Registro de Updates"},hindi={welcome="Dhanyavaad!\nNirmata: Noob_113233\nSolo Project",title="Basics Hacks",settings="Settings",language="Bhasha",close="X",walkspeed="Speed x2",reset="Reset",noclip="Noclip",version="v1.1 Alpha",closing="Band ho raha hai ",jumppower="Jump Shakti",infjump="Anant Jump",esp="ESP",invisible="Andhera FE",godmode="Devta Mode",guicustom="GUI Badlav",color="GUI Rang",font="Font",updatelog="Update Log"},japanese={welcome="Arigatou!\nSakusha: Noob_113233\nSoro seisaku",title="Basics Hacks",settings="Settei",language="Gengo",close="X",walkspeed="Supido x2",reset="Risetto",noclip="Nokurippu",version="v1.1 Alpha",closing="Tojimasu ",jumppower="Janpu Pawaa",infjump="Mugen Janpu",esp="ESP",invisible="Tomei FE",godmode="Kamisama Modo",guicustom="GUI Kasutamu",color="GUI Karaa",font="Fonto",updatelog="Apudeto Rogu"},german={welcome="Danke fuer die Nutzung!\nErstellt von Noob_113233.\nSolo Projekt",title="Basics Hacks",settings="Einstellungen",language="Sprache",close="X",walkspeed="Gehgeschwindigkeit x2",reset="Charakter zuruecksetzen",noclip="Noclip",version="Version: v1.1 Alpha",closing="Schliesst in ",jumppower="Sprungkraft",infjump="Unendlicher Sprung",esp="ESP (Name+Box+Distanz)",invisible="Unsichtbar FE",godmode="Gottmodus",guicustom="GUI Anpassung",color="GUI Farbe",font="Schriftart",updatelog="Update Protokoll"},arabic={welcome="شكرا لاستخدام سكريبتي!\nمن صنع Noob_113233\nمشروع فردي",title="Basics Hacks",settings="الاعدادات",language="اللغة",close="X",walkspeed="سرعة x2",reset="اعادة تشغيل",noclip="نوكليب",version="الاصدار: v1.1 Alpha",closing="الاغلاق خلال ",jumppower="قوة القفز",infjump="قفز لا نهائي",esp="ESP",invisible="الاختفاء FE",godmode="وضع الاله",guicustom="تخصيص الواجهة",color="لون الواجهة",font="نوع الخط",updatelog="سجل التحديثات"}}
 local currentLang=Languages.english
 local Players=game:GetService("Players")
 local LocalPlayer=Players.LocalPlayer
+local RunService=game:GetService("RunService")
+local Camera=workspace.CurrentCamera
+
+-- GUI Color y Font
+local guiColor=Color3.fromRGB(100,80,255)
+local fontList={Enum.Font.Gotham,Enum.Font.GothamBold,Enum.Font.Arial,Enum.Font.Code,Enum.Font.Cartoon}
+local fontNames={"Gotham","Gotham Bold","Arial","Code","Cartoon"}
+local currentFont=Enum.Font.Gotham
+
 local ScreenGui=Instance.new("ScreenGui")
 ScreenGui.Name="BasicsHacks"
 ScreenGui.ResetOnSpawn=false
 ScreenGui.ZIndexBehavior=Enum.ZIndexBehavior.Sibling
 ScreenGui.Parent=game:GetService("CoreGui")
+
+-- WELCOME
 local WelcomeFrame=Instance.new("Frame")
 WelcomeFrame.Size=UDim2.new(0,300,0,190)
 WelcomeFrame.Position=UDim2.new(0.5,-150,0.5,-95)
@@ -17,14 +28,14 @@ WelcomeFrame.ZIndex=20
 WelcomeFrame.Parent=ScreenGui
 Instance.new("UICorner",WelcomeFrame).CornerRadius=UDim.new(0,14)
 local WS=Instance.new("UIStroke",WelcomeFrame)
-WS.Color=Color3.fromRGB(100,80,255)
+WS.Color=guiColor
 WS.Thickness=2
 local WTitle=Instance.new("TextLabel",WelcomeFrame)
 WTitle.Size=UDim2.new(1,0,0,35)
 WTitle.Position=UDim2.new(0,0,0,8)
 WTitle.BackgroundTransparency=1
 WTitle.Text="BASICS HACKS"
-WTitle.TextColor3=Color3.fromRGB(120,90,255)
+WTitle.TextColor3=guiColor
 WTitle.TextSize=20
 WTitle.Font=Enum.Font.GothamBold
 WTitle.ZIndex=21
@@ -53,10 +64,12 @@ task.wait(1)
 end
 WelcomeFrame:Destroy()
 end)
+
+-- FLOAT BTN
 local FloatBtn=Instance.new("TextButton")
 FloatBtn.Size=UDim2.new(0,55,0,55)
 FloatBtn.Position=UDim2.new(0,15,0.5,0)
-FloatBtn.BackgroundColor3=Color3.fromRGB(100,80,255)
+FloatBtn.BackgroundColor3=guiColor
 FloatBtn.Text="B"
 FloatBtn.TextSize=24
 FloatBtn.Font=Enum.Font.GothamBold
@@ -89,10 +102,12 @@ if input.UserInputType==Enum.UserInputType.Touch or input.UserInputType==Enum.Us
 draggingFloat=false
 end
 end)
+
+-- MAIN FRAME
 local MainFrame=Instance.new("Frame")
 MainFrame.Name="MainFrame"
-MainFrame.Size=UDim2.new(0,280,0,370)
-MainFrame.Position=UDim2.new(0.5,-140,0.5,-185)
+MainFrame.Size=UDim2.new(0,290,0,420)
+MainFrame.Position=UDim2.new(0.5,-145,0.5,-210)
 MainFrame.BackgroundColor3=Color3.fromRGB(20,20,30)
 MainFrame.BorderSizePixel=0
 MainFrame.Visible=false
@@ -100,14 +115,14 @@ MainFrame.ZIndex=10
 MainFrame.Parent=ScreenGui
 Instance.new("UICorner",MainFrame).CornerRadius=UDim.new(0,12)
 local MS=Instance.new("UIStroke",MainFrame)
-MS.Color=Color3.fromRGB(100,80,255)
+MS.Color=guiColor
 MS.Thickness=2
 local dragging=false
 local dragStart=nil
 local startPos=nil
 local TitleBar=Instance.new("Frame")
 TitleBar.Size=UDim2.new(1,0,0,42)
-TitleBar.BackgroundColor3=Color3.fromRGB(100,80,255)
+TitleBar.BackgroundColor3=guiColor
 TitleBar.BorderSizePixel=0
 TitleBar.ZIndex=11
 TitleBar.Parent=MainFrame
@@ -152,15 +167,28 @@ CloseBtn.Font=Enum.Font.GothamBold
 CloseBtn.BorderSizePixel=0
 CloseBtn.ZIndex=13
 Instance.new("UICorner",CloseBtn).CornerRadius=UDim.new(0,6)
-local ContentFrame=Instance.new("Frame",MainFrame)
-ContentFrame.Size=UDim2.new(1,-20,1,-105)
-ContentFrame.Position=UDim2.new(0,10,0,50)
-ContentFrame.BackgroundTransparency=1
-ContentFrame.ZIndex=11
-local ListLayout=Instance.new("UIListLayout",ContentFrame)
-ListLayout.Padding=UDim.new(0,8)
+
+-- SCROLL para contenido principal
+local ScrollFrame=Instance.new("ScrollingFrame")
+ScrollFrame.Size=UDim2.new(1,-10,1,-105)
+ScrollFrame.Position=UDim2.new(0,5,0,48)
+ScrollFrame.BackgroundTransparency=1
+ScrollFrame.BorderSizePixel=0
+ScrollFrame.ScrollBarThickness=3
+ScrollFrame.ScrollBarImageColor3=guiColor
+ScrollFrame.CanvasSize=UDim2.new(0,0,0,0)
+ScrollFrame.ZIndex=11
+ScrollFrame.Parent=MainFrame
+local ListLayout=Instance.new("UIListLayout",ScrollFrame)
+ListLayout.Padding=UDim.new(0,6)
 ListLayout.SortOrder=Enum.SortOrder.LayoutOrder
-local VersionLabel=Instance.new("TextLabel",ContentFrame)
+ListLayout.FillDirection=Enum.FillDirection.Vertical
+local UIPadding=Instance.new("UIPadding",ScrollFrame)
+UIPadding.PaddingLeft=UDim.new(0,5)
+UIPadding.PaddingRight=UDim.new(0,5)
+UIPadding.PaddingTop=UDim.new(0,5)
+
+local VersionLabel=Instance.new("TextLabel",ScrollFrame)
 VersionLabel.Size=UDim2.new(1,0,0,18)
 VersionLabel.BackgroundTransparency=1
 VersionLabel.Text=currentLang.version
@@ -168,38 +196,51 @@ VersionLabel.TextColor3=Color3.fromRGB(120,100,200)
 VersionLabel.TextSize=11
 VersionLabel.Font=Enum.Font.Gotham
 VersionLabel.ZIndex=12
+
 local buttons={}
 local toggles={}
+local allLabels={}
+
+local function UpdateCanvasSize()
+ListLayout.Parent=nil
+ListLayout.Parent=ScrollFrame
+local total=ListLayout.AbsoluteContentSize.Y+20
+ScrollFrame.CanvasSize=UDim2.new(0,0,0,total)
+end
+
 local function CreateButton(id,labelText,callback)
-local Btn=Instance.new("TextButton",ContentFrame)
-Btn.Size=UDim2.new(1,0,0,40)
+local Btn=Instance.new("TextButton",ScrollFrame)
+Btn.Size=UDim2.new(1,-10,0,38)
 Btn.BackgroundColor3=Color3.fromRGB(35,35,50)
 Btn.Text=labelText
 Btn.TextColor3=Color3.fromRGB(220,220,255)
 Btn.TextSize=13
-Btn.Font=Enum.Font.Gotham
+Btn.Font=currentFont
 Btn.BorderSizePixel=0
 Btn.ZIndex=12
 Instance.new("UICorner",Btn).CornerRadius=UDim.new(0,7)
 local S=Instance.new("UIStroke",Btn)
-S.Color=Color3.fromRGB(70,60,180)
+S.Color=guiColor
 S.Thickness=1
 Btn.MouseEnter:Connect(function()Btn.BackgroundColor3=Color3.fromRGB(60,55,100)end)
 Btn.MouseLeave:Connect(function()Btn.BackgroundColor3=Color3.fromRGB(35,35,50)end)
 Btn.MouseButton1Click:Connect(callback)
 buttons[id]=Btn
+table.insert(allLabels,{obj=Btn,key=id})
+UpdateCanvasSize()
 return Btn
 end
+
 local function CreateToggle(id,labelText,callback)
 local state=false
-local TFrame=Instance.new("Frame",ContentFrame)
-TFrame.Size=UDim2.new(1,0,0,40)
+local TFrame=Instance.new("Frame",ScrollFrame)
+TFrame.Size=UDim2.new(1,-10,0,38)
 TFrame.BackgroundColor3=Color3.fromRGB(35,35,50)
 TFrame.BorderSizePixel=0
 TFrame.ZIndex=12
 Instance.new("UICorner",TFrame).CornerRadius=UDim.new(0,7)
 local FS=Instance.new("UIStroke",TFrame)
-FS.Color=Color3.fromRGB(70,60,180)
+FS.Color=guiColor
 FS.Thickness=1
 local Lbl=Instance.new("TextLabel",TFrame)
 Lbl.Size=UDim2.new(1,-60,1,0)
@@ -208,7 +249,7 @@ Lbl.BackgroundTransparency=1
 Lbl.Text=labelText
 Lbl.TextColor3=Color3.fromRGB(220,220,255)
 Lbl.TextSize=13
-Lbl.Font=Enum.Font.Gotham
+Lbl.Font=currentFont
 Lbl.TextXAlignment=Enum.TextXAlignment.Left
 Lbl.ZIndex=13
 local TBtn=Instance.new("TextButton",TFrame)
@@ -228,124 +269,218 @@ Circle.ZIndex=14
 Instance.new("UICorner",Circle).CornerRadius=UDim.new(1,0)
 TBtn.MouseButton1Click:Connect(function()
 state=not state
-TBtn.BackgroundColor3=state and Color3.fromRGB(100,80,255)or Color3.fromRGB(80,80,80)
+TBtn.BackgroundColor3=state and guiColor or Color3.fromRGB(80,80,80)
 Circle.Position=state and UDim2.new(1,-21,0.5,-9)or UDim2.new(0,3,0.5,-9)
 callback(state)
 end)
-toggles[id]={frame=TFrame,label=Lbl}
+toggles[id]={frame=TFrame,label=Lbl,toggle=TBtn}
+UpdateCanvasSize()
 return TFrame
 end
+
+local function CreateTextBox(id,labelText,placeholder,callback)
+local TFrame=Instance.new("Frame",ScrollFrame)
+TFrame.Size=UDim2.new(1,-10,0,65)
+TFrame.BackgroundColor3=Color3.fromRGB(35,35,50)
+TFrame.BorderSizePixel=0
+TFrame.ZIndex=12
+Instance.new("UICorner",TFrame).CornerRadius=UDim.new(0,7)
+local FS=Instance.new("UIStroke",TFrame)
+FS.Color=guiColor
+FS.Thickness=1
+local Lbl=Instance.new("TextLabel",TFrame)
+Lbl.Size=UDim2.new(1,-10,0,22)
+Lbl.Position=UDim2.new(0,10,0,4)
+Lbl.BackgroundTransparency=1
+Lbl.Text=labelText
+Lbl.TextColor3=Color3.fromRGB(220,220,255)
+Lbl.TextSize=12
+Lbl.Font=currentFont
+Lbl.TextXAlignment=Enum.TextXAlignment.Left
+Lbl.ZIndex=13
+local TB=Instance.new("TextBox",TFrame)
+TB.Size=UDim2.new(1,-15,0,26)
+TB.Position=UDim2.new(0,8,0,28)
+TB.BackgroundColor3=Color3.fromRGB(25,25,40)
+TB.Text=""
+TB.PlaceholderText=placeholder
+TB.TextColor3=Color3.fromRGB(220,220,255)
+TB.PlaceholderColor3=Color3.fromRGB(120,120,160)
+TB.TextSize=13
+TB.Font=currentFont
+TB.BorderSizePixel=0
+TB.ZIndex=13
+Instance.new("UICorner",TB).CornerRadius=UDim.new(0,5)
+TB.FocusLost:Connect(function(enter)
+if enter then callback(TB.Text) end
+end)
+buttons[id]={frame=TFrame,label=Lbl}
+UpdateCanvasSize()
+return TFrame
+end
+
+-- SEPARATOR
+local function CreateSeparator(text)
+local F=Instance.new("Frame",ScrollFrame)
+F.Size=UDim2.new(1,-10,0,22)
+F.BackgroundTransparency=1
+F.ZIndex=12
+local L=Instance.new("TextLabel",F)
+L.Size=UDim2.new(1,0,1,0)
+L.BackgroundTransparency=1
+L.Text="── "..text.." ──"
+L.TextColor3=guiColor
+L.TextSize=11
+L.Font=Enum.Font.GothamBold
+L.ZIndex=13
+UpdateCanvasSize()
+return F
+end
+
+-- FUNCIONES DEL JUEGO
+local espActive=false
+local espObjects={}
+
+local function ClearESP()
+for _,v in pairs(espObjects)do
+if v and v.Parent then v:Destroy() end
+end
+espObjects={}
+end
+
+local function CreateESP(player)
+if player==LocalPlayer then return end
+local char=player.Character
+if not char then return end
+local root=char:FindFirstChild("HumanoidRootPart")
+if not root then return end
+local bill=Instance.new("BillboardGui")
+bill.Name="ESP_"..player.Name
+bill.Size=UDim2.new(0,100,0,100)
+bill.StudsOffset=Vector3.new(0,3,0)
+bill.AlwaysOnTop=true
+bill.Parent=root
+local nameL=Instance.new("TextLabel",bill)
+nameL.Size=UDim2.new(1,0,0,20)
+nameL.Position=UDim2.new(0,0,0,0)
+nameL.BackgroundTransparency=1
+nameL.Text=player.Name
+nameL.TextColor3=Color3.fromRGB(255,50,50)
+nameL.TextSize=13
+nameL.Font=Enum.Font.GothamBold
+local distL=Instance.new("TextLabel",bill)
+distL.Size=UDim2.new(1,0,0,16)
+distL.Position=UDim2.new(0,0,0,0.22)
+distL.BackgroundTransparency=1
+distL.TextColor3=Color3.fromRGB(255,200,50)
+distL.TextSize=11
+distL.Font=Enum.Font.Gotham
+local box=Instance.new("SelectionBox")
+box.Color3=Color3.fromRGB(255,50,50)
+box.LineThickness=0.05
+box.SurfaceTransparency=0.8
+box.SurfaceColor3=Color3.fromRGB(255,50,50)
+box.Adornee=char
+box.Parent=workspace
+table.insert(espObjects,bill)
+table.insert(espObjects,box)
+task.spawn(function()
+while espActive and player.Character and player.Character:FindFirstChild("HumanoidRootPart") do
+local dist=math.floor((LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart") and (LocalPlayer.Character.HumanoidRootPart.Position-root.Position).Magnitude)or 0)
+distL.Text=dist.."m"
+task.wait(0.5)
+end
+end)
+end
+
+local function EnableESP()
+ClearESP()
+for _,p in pairs(Players:GetPlayers())do CreateESP(p) end
+Players.PlayerAdded:Connect(function(p)
+p.CharacterAdded:Connect(function()task.wait(1)if espActive then CreateESP(p)end end)
+end)
+end
+
+local infJumpConn=nil
+local function SetInfJump(state)
+if infJumpConn then infJumpConn:Disconnect()infJumpConn=nil end
+if state then
+infJumpConn=game:GetService("UserInputService").JumpRequest:Connect(function()
+if LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid")then
+LocalPlayer.Character:FindFirstChildOfClass("Humanoid"):ChangeState(Enum.HumanoidStateType.Jumping)
+end
+end)
+end
+end
+
+local godConn=nil
+local function SetGodmode(state)
+if godConn then godConn:Disconnect()godConn=nil end
+if state and LocalPlayer.Character then
+local hum=LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+if hum then
+hum.MaxHealth=math.huge
+hum.Health=math.huge
+godConn=hum.HealthChanged:Connect(function()hum.Health=math.huge end)
+end
+end
+end
+
+local function SetInvisible(state)
+if LocalPlayer.Character then
+for _,part in pairs(LocalPlayer.Character:GetDescendants())do
+if part:IsA("BasePart")and part.Name~="HumanoidRootPart"then
+part.LocalTransparencyModifier=state and 1 or 0
+end
+end
+end
+end
+
+-- BOTONES PRINCIPALES
+CreateSeparator("Movement")
 CreateButton("walkspeed",currentLang.walkspeed,function()
-LocalPlayer.Character.Humanoid.WalkSpeed=32
+if LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid")then
+LocalPlayer.Character:FindFirstChildOfClass("Humanoid").WalkSpeed=32
+end
 end)
+CreateTextBox("jumppower",currentLang.jumppower,"Ej: 100",function(val)
+local n=tonumber(val)
+if n and LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid")then
+LocalPlayer.Character:FindFirstChildOfClass("Humanoid").JumpPower=n
+end
+end)
+CreateToggle("infjump",currentLang.infjump,function(state)SetInfJump(state)end)
 CreateToggle("noclip",currentLang.noclip,function(state)
-LocalPlayer.Character.Humanoid.CollisionGroupId=state and 1 or 0
+if LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid")then
+LocalPlayer.Character:FindFirstChildOfClass("Humanoid").CollisionGroupId=state and 1 or 0
+end
 end)
+
+CreateSeparator("Visual")
+CreateToggle("esp",currentLang.esp,function(state)
+espActive=state
+if state then EnableESP()else ClearESP()end
+end)
+CreateToggle("invisible",currentLang.invisible,function(state)SetInvisible(state)end)
+
+CreateSeparator("Player")
+CreateToggle("godmode",currentLang.godmode,function(state)SetGodmode(state)end)
 CreateButton("reset",currentLang.reset,function()
-LocalPlayer.Character.Humanoid.Health=0
+if LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid")then
+LocalPlayer.Character:FindFirstChildOfClass("Humanoid").Health=0
+end
 end)
+
+UpdateCanvasSize()
+
+-- SETTINGS BTN
 local SettingsBtn=Instance.new("TextButton",MainFrame)
-SettingsBtn.Size=UDim2.new(1,-20,0,35)
-SettingsBtn.Position=UDim2.new(0,10,1,-45)
+SettingsBtn.Size=UDim2.new(1,-20,0,32)
+SettingsBtn.Position=UDim2.new(0,10,1,-40)
 SettingsBtn.BackgroundColor3=Color3.fromRGB(40,35,70)
 SettingsBtn.Text=currentLang.settings
 SettingsBtn.TextColor3=Color3.fromRGB(200,180,255)
 SettingsBtn.TextSize=13
 SettingsBtn.Font=Enum.Font.GothamBold
 SettingsBtn.BorderSizePixel=0
-SettingsBtn.ZIndex=12
-Instance.new("UICorner",SettingsBtn).CornerRadius=UDim.new(0,7)
-local SettingsPanel=Instance.new("Frame",ScreenGui)
-SettingsPanel.Size=UDim2.new(0,260,0,295)
-SettingsPanel.Position=UDim2.new(0.5,-130,0.5,-147)
-SettingsPanel.BackgroundColor3=Color3.fromRGB(18,18,28)
-SettingsPanel.BorderSizePixel=0
-SettingsPanel.Visible=false
-SettingsPanel.ZIndex=15
-Instance.new("UICorner",SettingsPanel).CornerRadius=UDim.new(0,12)
-local SPS=Instance.new("UIStroke",SettingsPanel)
-SPS.Color=Color3.fromRGB(100,80,255)
-SPS.Thickness=2
-local SPTitle=Instance.new("TextLabel",SettingsPanel)
-SPTitle.Size=UDim2.new(1,0,0,40)
-SPTitle.BackgroundTransparency=1
-SPTitle.Text=currentLang.settings
-SPTitle.TextColor3=Color3.fromRGB(200,180,255)
-SPTitle.TextSize=15
-SPTitle.Font=Enum.Font.GothamBold
-SPTitle.ZIndex=16
-local SPClose=Instance.new("TextButton",SettingsPanel)
-SPClose.Size=UDim2.new(0,30,0,30)
-SPClose.Position=UDim2.new(1,-35,0,5)
-SPClose.BackgroundColor3=Color3.fromRGB(200,50,50)
-SPClose.Text="X"
-SPClose.TextColor3=Color3.fromRGB(255,255,255)
-SPClose.TextSize=12
-SPClose.Font=Enum.Font.GothamBold
-SPClose.BorderSizePixel=0
-SPClose.ZIndex=17
-Instance.new("UICorner",SPClose).CornerRadius=UDim.new(0,6)
-local LangLabel=Instance.new("TextLabel",SettingsPanel)
-LangLabel.Size=UDim2.new(1,-20,0,25)
-LangLabel.Position=UDim2.new(0,10,0,45)
-LangLabel.BackgroundTransparency=1
-LangLabel.Text=currentLang.language..":"
-LangLabel.TextColor3=Color3.fromRGB(180,180,220)
-LangLabel.TextSize=13
-LangLabel.Font=Enum.Font.Gotham
-LangLabel.TextXAlignment=Enum.TextXAlignment.Left
-LangLabel.ZIndex=16
-local LangListFrame=Instance.new("Frame",SettingsPanel)
-LangListFrame.Size=UDim2.new(1,-20,0,215)
-LangListFrame.Position=UDim2.new(0,10,0,75)
-LangListFrame.BackgroundTransparency=1
-LangListFrame.ZIndex=16
-Instance.new("UIListLayout",LangListFrame).Padding=UDim.new(0,5)
-local langList={{key="english",label="English"},{key="spanish",label="Espanol"},{key="russian",label="Russkiy"},{key="portuguese",label="Portugues"},{key="hindi",label="Hindi"},{key="japanese",label="Nihongo"}}
-local function UpdateLanguage(langKey)
-currentLang=Languages[langKey]
-TitleLabel.Text="Basics Hacks"
-SettingsBtn.Text=currentLang.settings
-SPTitle.Text=currentLang.settings
-LangLabel.Text=currentLang.language..":"
-VersionLabel.Text=currentLang.version
-if buttons["walkspeed"]then buttons["walkspeed"].Text=currentLang.walkspeed end
-if buttons["reset"]then buttons["reset"].Text=currentLang.reset end
-if toggles["noclip"]then toggles["noclip"].label.Text=currentLang.noclip end
-end
-for _,lang in ipairs(langList)do
-local LBtn=Instance.new("TextButton",LangListFrame)
-LBtn.Size=UDim2.new(1,0,0,30)
-LBtn.BackgroundColor3=Color3.fromRGB(35,35,55)
-LBtn.Text=lang.label
-LBtn.TextColor3=Color3.fromRGB(210,210,255)
-LBtn.TextSize=13
-LBtn.Font=Enum.Font.Gotham
-LBtn.BorderSizePixel=0
-LBtn.ZIndex=17
-Instance.new("UICorner",LBtn).CornerRadius=UDim.new(0,6)
-LBtn.MouseEnter:Connect(function()LBtn.BackgroundColor3=Color3.fromRGB(60,55,100)end)
-LBtn.MouseLeave:Connect(function()LBtn.BackgroundColor3=Color3.fromRGB(35,35,55)end)
-LBtn.MouseButton1Click:Connect(function()
-UpdateLanguage(lang.key)
-SettingsPanel.Visible=false
-end)
-end
-FloatBtn.MouseButton1Click:Connect(function()
-if not wasDragging then
-MainFrame.Visible=not MainFrame.Visible
-SettingsPanel.Visible=false
-end
-wasDragging=false
-end)
-CloseBtn.MouseButton1Click:Connect(function()
-MainFrame.Visible=false
-SettingsPanel.Visible=false
-end)
-SettingsBtn.MouseButton1Click:Connect(function()
-SettingsPanel.Visible=not SettingsPanel.Visible
-end)
-SPClose.MouseButton1Click:Connect(function()
-SettingsPanel.Visible=false
-end)
-print("Basics Hacks v1.0 Alpha cargado - By Noob_113233")
+S
